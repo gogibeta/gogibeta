@@ -16,7 +16,6 @@ This is my lab account: a pure-Rust browser engine and AI browser controller, An
 
 - **RustyScan** — native Windows scanner, file monitor and cache cleanup in Rust.
 - **stop-apps / cache-cleaner** — accessibility-only Android utilities, no root needed.
-- **spellingbee-solver** — NYT Spelling Bee solver, Astro + Svelte.
 - **flop-continuous-agent** — FLOP testnet continuous agent in Rust.
 
 </details>
