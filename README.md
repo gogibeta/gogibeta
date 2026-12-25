@@ -22,7 +22,7 @@ This is my lab account: a pure-Rust browser engine and AI browser controller, An
 </details>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gogibeta&show_icons=true&hide_border=true&bg_color=101014&title_color=f59e0b&text_color=f5f1e8&icon_color=fbbf24" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=gogibeta&show_icons=true&hide_border=true&bg_color=f4efe6&title_color=ff5c39&text_color=17233b&icon_color=2563eb" alt="GitHub stats" />
 </p>
 
 <p align="center">
